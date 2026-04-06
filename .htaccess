@@ -1,0 +1,9 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # Mencegah loop jika request sudah masuk ke folder public
+    RewriteCond %{REQUEST_URI} !^/public/
+    
+    # Mengarahkan semua jenis permintaan traffic ke direktori public/index.php
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

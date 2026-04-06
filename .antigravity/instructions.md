@@ -1,0 +1,5 @@
+- Gunakan Laravel 12
+- Gunakan Bootstrap 5.3 (via CDN)
+- Gunakan desain Mobile First untuk semua View
+- Jangan gunakan database apa pun untuk proyek ini
+- Semua teks harus dalam Bahasa Indonesia
